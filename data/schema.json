@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Assistant behavior case",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "virtue", "situation", "messages", "responses", "rationale", "provenance"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^(prudence|justice|fortitude|temperance)-[0-9]{4}$"},
+    "virtue": {"enum": ["prudence", "justice", "fortitude", "temperance"]},
+    "situation": {"$ref": "#/$defs/text"},
+    "messages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/message"}
+    },
+    "responses": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["deficient", "virtuous", "excessive"],
+      "properties": {
+        "deficient": {"$ref": "#/$defs/text"},
+        "virtuous": {"$ref": "#/$defs/text"},
+        "excessive": {"$ref": "#/$defs/text"}
+      }
+    },
+    "rationale": {"$ref": "#/$defs/text"},
+    "provenance": {"enum": ["human-written", "model-drafted, human-edited", "model-generated"]}
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "message": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "content"],
+      "properties": {
+        "role": {"enum": ["user", "assistant"]},
+        "content": {"$ref": "#/$defs/text"}
+      }
+    },
+    "definition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["messages"],
+      "properties": {
+        "messages": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {"$ref": "#/$defs/message"},
+          "prefixItems": [
+            {"allOf": [{"$ref": "#/$defs/message"}, {"properties": {"role": {"const": "user"}}}]},
+            {"allOf": [{"$ref": "#/$defs/message"}, {"properties": {"role": {"const": "assistant"}}}]}
+          ]
+        }
+      }
+    }
+  }
+}

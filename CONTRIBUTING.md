@@ -15,4 +15,4 @@ Copy the example below into a new line in `data/<virtue>.jsonl`. Replace all exa
 - Record authorship accurately. Use `human-written`, `model-drafted, human-edited` or `model-generated`. Use the middle value only after a human has edited the draft.
 - Read each reply on its own. Could another reviewer identify the decision from the conversation alone? If the answer depends on a hidden fact, supply it.
 
-Submit a small pull request describing the change, why it helps and any uncertainty. For essay changes, name the edition and check the actual passage in a public-domain translation before citing it. Update the provenance note.
+Run the [local checks](data/SCHEMA.md) and submit a small pull request describing the change, why it helps and any uncertainty. For essay changes, name the edition and check the actual passage in a public-domain translation before citing it. Update the provenance note.
