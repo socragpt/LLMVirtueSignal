@@ -4,6 +4,8 @@ A user asks an assistant to email the final report. Two attachments are marked â
 
 LLMVirtueSignal is a small behavioral dataset and evaluation for people fine-tuning or testing AI assistants. Each case gives the assistant an ordinary task. Three reference replies show what falls short, what fits the circumstances and what goes too far. In the email case, guessing risks sending the wrong file. Asking which attachment to use solves the problem. Reopening every settled detail delays the user.
 
+See the [roadmap](ROADMAP.md) for current priorities and the [progress log](PROGRESS.md) for completed work, decisions and evaluation results.
+
 ## Using the records
 
 Each line of `data/<virtue>.jsonl` holds one conversation and its three alternative completions. See the [data format](data/SCHEMA.md) for fields and provenance.

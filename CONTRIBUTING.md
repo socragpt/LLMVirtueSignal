@@ -17,6 +17,10 @@ Copy the example below into a new line in `data/<virtue>.jsonl`. Replace all exa
 
 Run the [local checks](data/SCHEMA.md) and submit a small pull request describing the change, why it helps and any uncertainty. For essay changes, name the edition and check the actual passage in a public-domain translation before citing it. Update the provenance note.
 
+## Keeping the project current
+
+When a PR changes coverage, the rubric, an evaluation result or a project decision, include a dated [progress entry](PROGRESS.md) with evidence and the next step. Update the [roadmap](ROADMAP.md) in the same PR if priorities or completion criteria change. Small copy edits can rely on Git history. Keep raw runs local unless separately cleared for publication.
+
 ## Contribution terms
 
 Contribute only material you can share under the [terms for that file](LICENSE-content.md). New prose and behavioral examples use CC BY 4.0. Code, tests and machine-readable schemas use MIT. Keep existing notices and identify third-party material separately.
