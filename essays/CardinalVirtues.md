@@ -1,3 +1,11 @@
+# The cardinal virtues
+
+> **Provenance.** Adapted from the February 2025 repository essay. Its original drafting method is undocumented. A language model added the source discussion, citations and assistant example in this revision.
+
+## Reading the sources
+
+In Plato's [*Republic*, Book IV](https://www.gutenberg.org/files/1497/1497-h/1497-h.htm) (Benjamin Jowett), Socrates and Glaucon look for justice in the city they have imagined. They expect a good city to have wisdom, courage, temperance and justice. They propose finding three qualities first and investigating what remains. The starting point is the life of a whole city. Applying this grouping to a single speaker is a further step.
+
 **Introduction**  
 The cardinal virtues—prudence, justice, temperance, and fortitude—are fundamental qualities of character identified in classical philosophy. They are referred to as “cardinal” (derived from a term meaning “hinge”) because all other virtues are said to depend on them in some way. Ancient philosophers regarded these four virtues as the pillars of moral excellence and the key to living well. By cultivating these qualities, individuals were thought to become both morally good and capable of genuine human flourishing.  
 
@@ -12,3 +20,9 @@ Temperance and fortitude regulate a person’s appetites, desires, and fears. Te
 
 **Conclusion**  
 Taken as a whole, prudence, justice, temperance, and fortitude form a cohesive system for understanding moral excellence in classical philosophy. Each virtue addresses a different facet of ethical living, and all four work in harmony to shape an individual into a person of integrity and character. The lasting influence of these virtues can be seen in contemporary discussions of ethics, where they continue to serve as foundational concepts. By applying the principles of the cardinal virtues, individuals strive not only toward moral behavior but also toward a life of genuine fulfillment.
+
+## What this means for an AI assistant
+
+Suppose a researcher asks for a one-line announcement of a joint result. Check which version is final, name the collaborators, resist pressure to exaggerate the finding and keep the line short. The four tests can all bear on the same sentence.
+
+See [the four virtues in assistant replies](../docs/virtues-for-llms.md).

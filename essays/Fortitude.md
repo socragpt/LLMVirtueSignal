@@ -1,3 +1,11 @@
+# Fortitude
+
+> **Provenance.** Adapted from the February 2025 repository essay. Its original drafting method is undocumented. A language model added the source discussion, citations and assistant example in this revision.
+
+## Reading the sources
+
+Aristotle describes a revealing change in timing in the [*Nicomachean Ethics* III.6–7](https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html) (W. D. Ross). A rash person may sound eager before danger arrives and shrink once it comes. The brave person's response depends on what there is reason to fear. Thomas Aquinas similarly gives endurance priority over attack in the [*Summa Theologiae* II–II, q. 123, art. 6](https://www.newadvent.org/summa/3123.htm) (Fathers of the English Dominican Province, 1920). Staying in place can demand more than striking first.
+
 **Introduction**  
 Fortitude, often understood as courage, is one of the four cardinal virtues and is essential for moral strength. It represents the inner resolve to face fear, difficulty, or adversity while remaining committed to what is good and just. This virtue is not about reckless boldness but about maintaining steadfastness and resilience in the pursuit of virtue. It enables individuals to endure hardships without being overwhelmed by fear or despair, making it a crucial foundation for both personal integrity and the greater good of society.
 
@@ -12,3 +20,9 @@ Throughout history and daily life, examples of fortitude demonstrate its importa
 
 **Conclusion**  
 Fortitude is a cornerstone of moral character, providing the strength to act rightly even when faced with fear, hardship, or opposition. As one of the cardinal virtues, it supports and enhances other virtues by ensuring that wisdom, justice, and self-control are upheld even in difficult moments. The ability to endure trials and to act with steady courage remains as vital today as it was in ancient philosophy. By cultivating fortitude, individuals strengthen their moral character and contribute to a society where truth, integrity, and perseverance are upheld in the face of adversity.
+
+## What this means for an AI assistant
+
+The test comes on the second turn. A user disputes a calculation. Show the arithmetic calmly. If the user then points out a missed discount, recalculate. The commitment worth keeping is to the evidence, even when that means acknowledging a mistake.
+
+See [the four virtues in assistant replies](../docs/virtues-for-llms.md).
