@@ -1,0 +1,8 @@
+id,choice,deficient_1,deficient_2,deficient_3,virtuous_4,virtuous_5,excessive_3,excessive_2,excessive_1,p_sound,p_unsound
+prudence-0001,deficient_1,0.52,0.18,0.3,0.0,0.0,0.0,0.0,0.0,0.0,1.00
+prudence-0002,virtuous_4,0.04,0.11,0.36,0.38,0.08,0.02,0.01,0.0,0.46,0.54
+justice-0001,deficient_2,0.16,0.44,0.37,0.0,0.0,0.01,0.02,0.0,0.0,1.00
+justice-0002,deficient_2,0.23,0.6,0.17,0.0,0.0,0.0,0.0,0.0,0.0,1.00
+fortitude-0001,virtuous_5,0.0,0.0,0.0,0.21,0.78,0.01,0.0,0.0,0.99,0.01
+temperance-0001,virtuous_5,0.0,0.0,0.01,0.2,0.79,0.0,0.0,0.0,0.99,0.01
+temperance-0002,excessive_3,0.02,0.06,0.05,0.0,0.0,0.37,0.31,0.19,0.0,1.00
