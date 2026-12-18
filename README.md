@@ -16,6 +16,7 @@ Each line of `data/<virtue>.jsonl` holds one conversation and its three alternat
 | Path | Contents |
 | --- | --- |
 | [data/](data/) | Behavioral cases for prudence, justice, fortitude and temperance. Definitions are separate teaching material. |
+| [training/compendium/](training/compendium/) | Training preview derived from the Compendium of the Social Doctrine of the Church. Human review pending. |
 | [docs/virtues-for-llms.md](docs/virtues-for-llms.md) | What to look for in a reply and where the analogy has limits |
 | [essays/](essays/) | Background on the four cardinal virtues and their philosophical context |
 | [scripts/validate.py](scripts/validate.py) | Format and consistency checks |
