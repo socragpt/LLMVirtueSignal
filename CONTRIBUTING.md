@@ -16,3 +16,7 @@ Copy the example below into a new line in `data/<virtue>.jsonl`. Replace all exa
 - Read each reply on its own. Could another reviewer identify the decision from the conversation alone? If the answer depends on a hidden fact, supply it.
 
 Run the [local checks](data/SCHEMA.md) and submit a small pull request describing the change, why it helps and any uncertainty. For essay changes, name the edition and check the actual passage in a public-domain translation before citing it. Update the provenance note.
+
+## Contribution terms
+
+Contribute only material you can share under the [terms for that file](LICENSE-content.md). New prose and behavioral examples use CC BY 4.0. Code, tests and machine-readable schemas use MIT. Keep existing notices and identify third-party material separately.

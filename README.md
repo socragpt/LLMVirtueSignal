@@ -34,4 +34,4 @@ Start with the [copyable record and review checklist](CONTRIBUTING.md). Pick a s
 
 ## License
 
-The repository uses the [MIT License](LICENSE). [Issue #1](https://github.com/socragpt/LLMVirtueSignal/issues/1) tracks the separate licensing question for text and data.
+Code and tooling use [MIT](LICENSE). New project writing and behavioral data use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [licensing and attribution](LICENSE-content.md) for the original MIT material, source texts and a credit line you can reuse.
