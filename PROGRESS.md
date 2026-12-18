@@ -2,7 +2,15 @@
 
 Latest entries first. The [roadmap](ROADMAP.md) describes what comes next. This log records what actually happened. Use the template below for a new result or decision. Preserve earlier findings when correcting them.
 
-## 2026-12-18 · First behavioral release candidate
+## 2026-12-18 · Training and evaluation become separate releases
+
+**Decision** · Build a Catholic-informed training dataset for Hugging Face and a separate VirtueSignal Benchmark for major models. The dataset should help trainers target specific behaviors. The benchmark should measure whether those behaviors transfer to new tasks.
+
+**Why** · After reviewing [VirtueBench V2](https://github.com/christian-machine-intelligence/virtue-bench-2) and [the graded scoring proposal](https://github.com/christian-machine-intelligence/virtue-bench-2/issues/1), we retained free-form assistant replies as the main task. Varying pressure while holding the decision fixed is a promising way to test consistency.
+
+**Next step** · Pilot the source and review fields in the [roadmap](ROADMAP.md) on one development case per virtue. The public 40 are candidates for review. Reserve independent scenario families for evaluation. No fine-tune, Hugging Face release or multi-model benchmark has been completed.
+
+## 2026-12-18 · First behavioral collection
 
 **State** · [Eight PRs merged into main](https://github.com/socragpt/LLMVirtueSignal/commits/e63a7ad0ba62a5da31a011606f595aba484e0075/). The merged tree matched the tested files. The validator accepted 40 behavioral cases and six definitions. Eight tests passed and the offline runner prepared 40 inputs.
 
