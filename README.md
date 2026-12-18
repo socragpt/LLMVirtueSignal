@@ -23,7 +23,7 @@ Each line of `data/<virtue>.jsonl` holds one conversation and its three alternat
 
 ## Contributing
 
-Start with the [copyable record and review checklist](CONTRIBUTING.md). Pick a situation where small differences in the assistant's choice matter. Submit a focused pull request and explain which detail changes the right response. The first target is ten cases per virtue, with a longer-term goal of 25 each. The examples express editorial judgments about replies. They cannot establish a model's character.
+Start with the [copyable record and review checklist](CONTRIBUTING.md). Pick a situation where small differences in the assistant's choice matter. Submit a focused pull request and explain which detail changes the right response. There are ten cases per virtue, with a longer-term goal of 25 each. The examples express editorial judgments about replies. They cannot establish a model's character.
 
 ## Related work
 
