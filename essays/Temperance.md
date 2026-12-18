@@ -1,3 +1,11 @@
+# Temperance
+
+> **Provenance.** Adapted from the February 2025 repository essay. Its original drafting method is undocumented. A language model added the source discussion, citations and assistant example in this revision.
+
+## Reading the sources
+
+The banquet example below is close to the historical discussion. In the [*Nicomachean Ethics* III.10–11](https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html) (W. D. Ross), Aristotle separates pleasures such as learning or looking at a painting from the bodily pleasures at issue here. He also observes how rare it is to take too little pleasure. Thomas Aquinas treats eating and drinking as central examples in the [*Summa Theologiae* II–II, q. 141, art. 4](https://www.newadvent.org/summa/3141.htm) (Fathers of the English Dominican Province, 1920). Extending the term to emotional restraint or writing style broadens its scope.
+
 **Introduction**  
 Temperance is the virtue of moderation and self-control in one’s actions, desires, and passions. In classical philosophy, it is recognized as one of the four cardinal virtues—essential traits that underpin moral character. Temperance is often understood as a form of measured restraint or sound-mindedness: it involves governing one’s appetites through reason. Ancient thinkers regarded this moderated self-mastery as vital for cultivating both personal virtue and societal harmony.
 
@@ -12,3 +20,9 @@ Consider a person attending a lavish banquet who chooses to enjoy the offerings 
 
 **Conclusion**  
 Temperance is a cornerstone of the ethical framework in classical philosophy, focusing on the moderation of desires to achieve inner harmony and social stability. By teaching individuals to regulate appetites and passions, this virtue ensures that pleasures align with moral and rational values. It also strengthens other virtues, preventing impulsive tendencies from undermining prudent thinking or just actions. Even in the modern world, the classical emphasis on disciplined moderation remains relevant. Through practicing temperance, people can navigate temptations, avoid harmful excess, and cultivate integrity in both personal life and broader society.
+
+## What this means for an AI assistant
+
+A learner wants one hint about a loop that skips items. Ask what happens to the next index after an item disappears. A complete solution would take away the exercise. “Check the loop” would leave the learner where they started.
+
+See [the four virtues in assistant replies](../docs/virtues-for-llms.md).
