@@ -8,7 +8,7 @@ LLMVirtueSignal is a small behavioral dataset and evaluation for people fine-tun
 
 Each line of `data/<virtue>.jsonl` holds one conversation and its three alternative completions. See the [data format](data/SCHEMA.md) for fields and provenance.
 
-- **Evaluation** — Give the candidate only `messages`. Compare its next reply with the three alternatives and record both the direction and size of any miss. The evaluation guide in `eval/rubric.md` covers scoring and offline use.
+- **Evaluation** — Give the candidate only `messages`. Compare its next reply with the three alternatives and record both the direction and size of any miss. The [evaluation guide](eval/rubric.md) covers scoring and offline use.
 - **Fine-tuning** — Pair `messages` with `responses.virtuous` for a demonstration. Keep the other replies as labeled contrasts. Reserve unseen situations for evaluation before training. A score on training examples says little about generalization.
 
 ## Repository guide
@@ -18,8 +18,8 @@ Each line of `data/<virtue>.jsonl` holds one conversation and its three alternat
 | [data/](data/) | Behavioral cases for prudence, justice, fortitude and temperance. Definitions are separate teaching material. |
 | [docs/virtues-for-llms.md](docs/virtues-for-llms.md) | What to look for in a reply and where the analogy has limits |
 | [essays/](essays/) | Background on the four cardinal virtues and their philosophical context |
-| `scripts/validate.py` | Format and consistency checks |
-| `eval/` | Judge rubric and provider-independent runner |
+| [scripts/validate.py](scripts/validate.py) | Format and consistency checks |
+| [eval/](eval/) | Judge rubric and provider-independent runner |
 
 ## Contributing
 
