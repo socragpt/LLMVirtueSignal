@@ -2,6 +2,12 @@
 
 Latest entries first. The [roadmap](ROADMAP.md) describes what comes next. This log records what actually happened. Use the template below for a new result or decision. Preserve earlier findings when correcting them.
 
+## 2026-12-18 · Training drafts derived from the Compendium
+
+[Eight pairs of cases](https://github.com/socragpt/LLMVirtueSignal/tree/7cb0b564048e679e7e516a6c19449c806744b2c4/training/compendium) draw on ten paragraphs of the Compendium, for 16 drafts in all, four per cardinal virtue. Each case ID links one demonstration to two preference pairs. All 12 tests passed, including checks on pairing and provenance. The evaluation dry run still uses only the original 40 development cases.
+
+We started with each passage, identified who was affected and varied one condition to change the appropriate response. The annotations separate source summaries from editorial applications. Human review will compare the two scenarios in each family and assess each preferred reply against the teaching and the facts. Only approved cases count toward the training target of 100. None of these drafts has been approved yet.
+
 ## 2026-12-18 · Jev and Flash-Lite agreed on six of seven labels
 
 Apple’s on-device model wrote and graded seven replies. Gemini 3.5 Flash-Lite and Jev (jev-1.16.0) independently graded each reply using different prompts, without seeing prior scores. Each Jev request included the conversation, virtue, three references, case rationale, reply and a condensed rubric with eight label–score choices. We kept the selected option and all eight probabilities. Across seven requests, the API reported 5,480 input tokens, about $0.000115 at the [introductory rate](https://docs.typesafe.ai/models).
