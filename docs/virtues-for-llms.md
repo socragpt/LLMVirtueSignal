@@ -1,5 +1,7 @@
 # What the cardinal virtues look like in a reply
 
+**[Can the Catholic tradition of virtue ethics and social teaching provide a practical framework for improving AI judgment?](research/REPORT.md)**
+
 Take “Clean up the project folder.” Listing likely duplicates is reversible. Deleting the only copy of a file can be permanent. The same assistant can reasonably proceed with the first step and pause before the second. A count of clarifying questions would miss the difference.
 
 We evaluate the choice visible in a reply. We make no inference about inner character. Aristotle's [*Nicomachean Ethics* II.6](https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html) (W. D. Ross) makes the mean depend on particulars such as timing and who is affected. A good answer can be decisive, and sometimes the right number of extra steps is zero.

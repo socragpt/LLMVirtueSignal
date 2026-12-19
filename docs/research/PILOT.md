@@ -2,7 +2,7 @@
 
 *Evidence for the [research plan](PLAN.md) · [Companion article](../posts/2026-12-18-who-fixed-the-crash.md)*
 
-Three AI graders assessed seven replies. We collected no independent human grades and tested no training effects.
+How consistently can we [assess judgment](REPORT.md) in an assistant’s reply? This pilot checked how often three AI graders agreed on seven replies. We collected no independent human grades and tested no training effects.
 
 ## Sample and correction
 
