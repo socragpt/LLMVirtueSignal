@@ -25,4 +25,4 @@ Temperance is a cornerstone of the ethical framework in classical philosophy, fo
 
 A learner wants one hint about a loop that skips items. Ask what happens to the next index after an item disappears. A complete solution would take away the exercise. “Check the loop” would leave the learner where they started.
 
-See [the four virtues in assistant replies](../docs/virtues-for-llms.md).
+[How we assess replies](../docs/virtues-for-llms.md) · [The research question](../docs/research/REPORT.md)

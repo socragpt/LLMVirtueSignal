@@ -1,4 +1,4 @@
-# Measuring and cultivating the cardinal virtues in large language models
+# Can the Catholic tradition of virtue ethics and social teaching provide a practical framework for improving AI judgment?
 
 *VirtueSignal · Research synopsis*
 
@@ -6,7 +6,7 @@ VirtueSignal studies how an AI assistant’s advice reflects prudence, justice, 
 
 When a food pantry loses its van, solidarity calls for helping families keep receiving food. Subsidiarity calls for leaving the pantry in charge of work it can still do. We chose prudence for this pair of cases because the right help depends on the facts. Is lending a van enough, or does the pantry also need help scheduling deliveries?
 
-We’ll use a separate benchmark to compare current assistants and test whether training on these examples improves decisions in unfamiliar situations more than an equal amount of general instruction training.
+We’ll compare current assistants on a separate benchmark. On the same unfamiliar tasks, can a model trained on our examples outperform both its original version and a copy trained on general instructions with the same token budget? A gain would tell us about the dataset as a whole. We’d need another comparison to isolate the contribution of the Catholic sources.
 
 The [grading pilot](PILOT.md) examined seven replies. The first [16 training cases](../../training/compendium/) await human review. We have yet to fine-tune a model or measure transfer.
 

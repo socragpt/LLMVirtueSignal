@@ -24,7 +24,9 @@ The developer gave no name, so we’d use a placeholder.
 
 Putting the developer first still leaves room for Sal. Each gets credit for a specific contribution.
 
-VirtueSignal asks whether we can teach an AI assistant to notice details like that in ordinary work. We’re starting with the four cardinal virtues in Catholic moral teaching — prudence, justice, fortitude and temperance. We measure the choices a reader can see in the reply.
+**Can the Catholic tradition of virtue ethics and social teaching provide a practical framework for improving AI judgment?**
+
+In the thank-you note, justice means giving each developer credit for the work they did. We look for the other three cardinal virtues — prudence, fortitude and temperance — in equally ordinary decisions.
 
 ## What changes when the dispatcher is out?
 
@@ -46,6 +48,6 @@ Their agreement alone tells us little. A student asked for one programming hint 
 
 We’ll ask human reviewers two questions. Did the assistant make a sound choice? If it missed, what exactly went wrong?
 
-We haven’t fine-tuned a model yet. We plan to test the same open-weight model on unfamiliar situations before and after training. One sign of progress would be easy to recognize. Change who found the bug and who fixed it, and the credit follows the work.
+We haven’t fine-tuned a model yet. We’ll compare the original model with two copies, one trained on our examples and one given an equal amount of general instruction training. If we swap who found the bug and who fixed it, the credit should follow the work.
 
 [Read the methods and results](https://github.com/socragpt/LLMVirtueSignal/blob/main/docs/research/PILOT.md) · [Follow the field notes](https://github.com/socragpt/LLMVirtueSignal/issues/13)

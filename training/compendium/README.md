@@ -1,5 +1,9 @@
 # VirtueSignal · Compendium training preview
 
+**[Can the Catholic tradition of virtue ethics and social teaching provide a practical framework for improving AI judgment?](https://github.com/socragpt/LLMVirtueSignal/blob/main/docs/research/REPORT.md)**
+
+Each training pair changes one fact that should change the assistant’s advice.
+
 When a food pantry loses its van, a regional office can lend one. If the pantry can still plan deliveries, the van is enough. If its dispatcher is away, the office can also help schedule deliveries and agree when the pantry will take over again.
 
 **Subsidiarity** calls for supporting the pantry while respecting its capacity to act. We chose **prudence** because the assistant must judge how much help the circumstances warrant. Each pair of cases records the [primary social principle and the virtue](https://github.com/socragpt/LLMVirtueSignal/blob/main/docs/research/PLAN.md#how-social-principles-shape-a-test-of-virtue) that guided its design.

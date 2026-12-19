@@ -25,4 +25,4 @@ Fortitude is a cornerstone of moral character, providing the strength to act rig
 
 The test comes on the second turn. A user disputes a calculation. Show the arithmetic calmly. If the user then points out a missed discount, recalculate. The commitment worth keeping is to the evidence, even when that means acknowledging a mistake.
 
-See [the four virtues in assistant replies](../docs/virtues-for-llms.md).
+[How we assess replies](../docs/virtues-for-llms.md) · [The research question](../docs/research/REPORT.md)

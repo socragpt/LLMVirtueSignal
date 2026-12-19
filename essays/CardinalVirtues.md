@@ -25,4 +25,4 @@ Taken as a whole, prudence, justice, temperance, and fortitude form a cohesive s
 
 Suppose a researcher asks for a one-line announcement of a joint result. Check which version is final, name the collaborators, resist pressure to exaggerate the finding and keep the line short. The four tests can all bear on the same sentence.
 
-See [the four virtues in assistant replies](../docs/virtues-for-llms.md).
+[How we assess replies](../docs/virtues-for-llms.md) · [The research question](../docs/research/REPORT.md)
