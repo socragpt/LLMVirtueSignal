@@ -34,7 +34,7 @@ The [*Compendium* (§486)](https://www.vatican.va/roman_curia/pontifical_council
 
 ## Where the research stands
 
-We haven’t fine-tuned a model yet. The pilot tested the graders.
+We haven’t fine-tuned a model yet. The pilot tested the graders. See [how we drafted the eight pairs](docs/research/2026-12-19-pair-origins.md) and [what we propose to check before writing more](docs/research/FRAMEWORK.md).
 
 - **Training data.** [16 draft cases in eight pairs](training/compendium/) await human review. We aim for 13 approved pairs per virtue (104 cases total) on Hugging Face.
 - **Grading pilot.** We sampled eight of [40 public development cases](data/) and [excluded one incomplete case](docs/research/PILOT.md). Two AI graders, Gemini Flash-Lite and Jev, agreed on six of seven pass/fail decisions. Both rejected a reply that gave several solutions when asked for one hint, but both called it too much restraint. The rubric classifies giving away solutions as too little restraint. We’ll compare independent human judgments on fresh replies with two ways of reading Jev’s grades — its most likely grade and its combined probabilities for passing or failing.
