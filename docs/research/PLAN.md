@@ -24,7 +24,7 @@ Several virtues can matter in one case. For each pair, reviewers should identify
 
 In our [seven-reply pilot](PILOT.md), two AI graders rejected an answer that gave several solutions when the learner asked for one hint. Both called it too much restraint. Our [rubric](../../eval/rubric.md) calls it too little.
 
-Prepare **16 fresh development replies**, four per virtue, covering passes and both kinds of failure. Exclude the 16 training drafts and all benchmark tasks. Two people independently score shuffled replies without seeing model names or prior grades. Each records a reason, a score and a label. Scores of 4–5 pass. For 1–3, identify what fell short or went too far.
+[The first scoring packets are ready](2026-12-19-rehearsal.md). Two people will independently score 16 new replies to public development prompts, four per virtue. We designed the replies to include sound choices and examples of too little or too much of the target behavior. We excluded the pilot prompts, training drafts and benchmark tasks. Each person records a reason, a score and a label without seeing model names or prior grades. Scores of 4–5 pass. For 1–3, identify what fell short or went too far.
 
 Our proposed minimum agreement is **14 of 16 verdicts** and **12 of 16 three-way labels** (*virtuous*, deficient or excessive). Before resolving differences, a third reviewer checks every rationale against the rubric, including agreements. If either count falls short or both graders reverse a rubric definition, clarify the guidance and repeat with fresh replies. This rehearsal alone cannot establish reliability on new tasks.
 
