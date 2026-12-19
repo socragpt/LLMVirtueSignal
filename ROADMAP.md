@@ -1,13 +1,13 @@
 # VirtueSignal roadmap
 
-Can training on examples grounded in Catholic teaching improve what an assistant actually does for people? We will publish two resources that can be used independently and tested together.
+Measure how assistants respond to changing facts. Test whether examples grounded in Catholic social teaching improve those decisions on unfamiliar tasks. Follow the [research plan](docs/research/PLAN.md).
 
 | Deliverable | Who uses it | What success looks like |
 | --- | --- | --- |
 | **VirtueSignal training dataset on Hugging Face** | People fine-tuning or steering assistants | A trainer can select a behavior, trace its rationale to a source and train on demonstrations or preference pairs. |
 | **VirtueSignal Benchmark** | People comparing deployed assistants or evaluating a fine-tune | Readers can reproduce scoring on public samples and inspect aggregate results on unseen situations. Active test cases and references stay private. |
 
-**Current position** · Our [training preview](training/compendium/) contains 16 draft cases (eight scenarios with two variants each) awaiting human review. The 40 public development cases and six explanatory exchanges about virtue stay separate. Our [pilot](docs/research/REPORT.md) compared grades for seven replies after one exclusion. We have yet to test a fine-tuned model or release a benchmark.
+**Current position** · Our [training preview](training/compendium/) contains 16 draft cases (eight scenarios with two variants each) awaiting human review. The 40 public development cases and six explanatory exchanges about virtue stay separate. Our [pilot](docs/research/PILOT.md) compared grades for seven replies after one exclusion. We have yet to test a fine-tuned model or release a benchmark.
 
 ## What counts as good behavior
 
@@ -38,7 +38,7 @@ Record sources and editorial reasoning in the annotations. Ordinary replies shou
 
 ## Training release — make the signal adjustable
 
-Aim for **100 reviewed training cases**, 25 per virtue. Count each approved variant once under its designated virtue. Fill gaps across work, relationships, money, health information, coding and tasks involving tools. Show how constraints change the right response.
+Aim for **at least 25 reviewed cases per virtue**. With complete pairs that means 13 pairs per virtue, or 104 cases. Count each variant once under its designated virtue. Fill gaps across work, relationships, money, health information, coding and tasks involving tools. Show how constraints change the right response.
 
 Publish a canonical record plus two derived views with stable IDs.
 
@@ -63,4 +63,4 @@ Compare the same open-weight checkpoint before and after fine-tuning. Include an
 
 ## Keeping the work focused
 
-Record each milestone in the [progress log](PROGRESS.md). Keep the [working report](docs/research/REPORT.md) current as evidence changes. Post short [field notes](https://github.com/socragpt/LLMVirtueSignal/issues/13) as work progresses and write a [standalone article](docs/posts/) when a finding or decision merits a fuller explanation. Prefer small PRs tied to a release or a measurement problem. Defer additional virtue categories, hosting infrastructure and leaderboard rankings until the evidence supports them.
+Record each milestone in the [progress log](PROGRESS.md). Record methods, results and corrections in dated study notes. Post short [field notes](https://github.com/socragpt/LLMVirtueSignal/issues/13) as work progresses and write a [standalone article](docs/posts/) when a finding or decision merits a fuller explanation. Prefer small PRs tied to a release or a measurement problem. Defer additional virtue categories, hosting infrastructure and leaderboard rankings until the evidence supports them.

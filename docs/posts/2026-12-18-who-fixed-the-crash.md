@@ -48,4 +48,4 @@ We’ll ask human reviewers two questions. Did the assistant make a sound choice
 
 We haven’t fine-tuned a model yet. We plan to test the same open-weight model on unfamiliar situations before and after training. One sign of progress would be easy to recognize. Change who found the bug and who fixed it, and the credit follows the work.
 
-[Read the methods and results](https://github.com/socragpt/LLMVirtueSignal/blob/main/docs/research/REPORT.md) · [Follow the field notes](https://github.com/socragpt/LLMVirtueSignal/issues/13)
+[Read the methods and results](https://github.com/socragpt/LLMVirtueSignal/blob/main/docs/research/PILOT.md) · [Follow the field notes](https://github.com/socragpt/LLMVirtueSignal/issues/13)

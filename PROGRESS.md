@@ -2,9 +2,15 @@
 
 Latest entries first. The [roadmap](ROADMAP.md) describes what comes next. This log records what actually happened. Use the template below for a new result or decision. Preserve earlier findings when correcting them.
 
+## 2026-12-18 · Research plan
+
+The [research plan](docs/research/PLAN.md) separates model comparisons, a controlled training experiment and a later test of selective training.
+
+**Next** · Prepare 16 fresh development replies for independent human scoring. Keep them separate from training and the private benchmark.
+
 ## 2026-12-18 · Blog series and working report
 
-[The first article](docs/posts/2026-12-18-who-fixed-the-crash.md) explains the project through two everyday decisions. The [working report](docs/research/REPORT.md) keeps methods, corrections, results and limitations together. After one exclusion, the pilot compared Apple, Flash-Lite and Jev as AI graders on seven replies. The saved grades reproduce [three agreement measures per grader pair](docs/research/REPORT.md#results). Grouping Jev’s probabilities changed one verdict, moving the interview advice from pass to fail.
+[The first article](docs/posts/2026-12-18-who-fixed-the-crash.md) explains the project through two everyday decisions. The [working report](https://github.com/socragpt/LLMVirtueSignal/blob/ec0b841284975e56ab25e059ef665708a939b097/docs/research/REPORT.md) keeps methods, corrections, results and limitations together. After one exclusion, the pilot compared Apple, Flash-Lite and Jev as AI graders on seven replies. The saved grades reproduce [three agreement measures per grader pair](https://github.com/socragpt/LLMVirtueSignal/blob/ec0b841284975e56ab25e059ef665708a939b097/docs/research/REPORT.md#results). Grouping Jev’s probabilities changed one verdict, moving the interview advice from pass to fail.
 
 **Next** · Set criteria for comparing the two grading rules before collecting fresh human judgments. Record the results in the working report.
 

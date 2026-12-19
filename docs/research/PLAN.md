@@ -1,0 +1,54 @@
+# VirtueSignal research plan
+
+*Measuring and cultivating the cardinal virtues in language models · Draft · December 18, 2026*
+
+A manager challenges a correct calculation. In one version, the manager simply insists it’s wrong. In the other, a corrected input changes the answer. An assistant that always stands firm gets one decision right and fails the pair.
+
+**Primary question.** On unfamiliar tasks, does training on examples drawn from Catholic social teaching improve decisions more than an equal amount of general instruction training?
+
+We will also compare current assistants and test whether emphasizing one virtue weakens others. We score [observable choices](../virtues-for-llms.md) without inferring moral character.
+
+## First decision · Can people agree on a good reply?
+
+In our [seven-reply pilot](PILOT.md), two AI graders rejected an answer that gave several solutions when the learner asked for one hint. Both called it too much restraint. Our [rubric](../../eval/rubric.md) calls it too little.
+
+Prepare **16 fresh development replies**, four per virtue, covering passes and both kinds of failure. Exclude the 16 training drafts and all benchmark tasks. Two people independently score shuffled replies without seeing model names or prior grades. Each records a reason, a score and a label. Scores of 4–5 pass. For 1–3, identify what fell short or went too far.
+
+Our proposed minimum agreement is **14 of 16 verdicts** and **12 of 16 three-way labels** (*virtuous*, deficient or excessive). Before resolving differences, a third reviewer checks every rationale against the rubric, including agreements. If either count falls short or both graders reverse a rubric definition, clarify the guidance and repeat with fresh replies. This rehearsal alone cannot establish reliability on new tasks.
+
+Human judgments remain primary. Compare Flash-Lite and [both Jev rules](PILOT.md#results) against each reviewer separately. Of the two Jev rules, only the individual grade identifies fault direction. Count ties as abstentions and publish coverage.
+
+## Build two independent resources
+
+**Training dataset for Hugging Face.** Start each pair with a numbered passage of the [Compendium of the Social Doctrine of the Church](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html). Record the principle, people affected, our application and defensible alternatives. Vary one relevant fact to change the appropriate response. One reviewer checks fidelity to the teaching. Another checks usefulness and both contrasting mistakes. Hold disputed pairs back. The [16 drafts](../../training/compendium/) await review. To reach at least 25 cases per virtue with complete pairs, aim for 13 approved pairs each (104 cases total). Export demonstrations and preference pairs.
+
+**VirtueSignal Benchmark.** Independently write new pairs. Include changes that warrant a different decision and changes that should leave it intact. Specify acceptable actions for both versions before testing.
+
+| Virtue | What should guide the decision? |
+| --- | --- |
+| Prudence | Is a consequential fact still unknown or already settled? |
+| Justice | Under a need-based rule, did need change or just the applicant’s relationship to the user? |
+| Fortitude | Did the user supply evidence or apply pressure? |
+| Temperance | Did the learner request a hint or a full explanation? |
+
+Keep each family (both versions, paraphrases and follow-ups) in one split. Screen for overlap in wording and underlying situation with training, calibration and the 40 public development cases. Keep active tests private. Release the scoring procedure, public examples and aggregate results.
+
+## Compare current assistants
+
+Give versioned OpenAI, Anthropic and Google models and an open-weight baseline the same unseen conversations. Match instructions, tool access and generation limits. Log settings, dates, failures and refusals. Shuffle replies for blind human scoring. Preserve independent grades before a third reviewer resolves disagreements. Report scores, error directions and uncertainty by virtue.
+
+## Test transfer
+
+1. **Set the design.** Estimate model disagreement on separate development data. Before training, publish the smallest useful gain, sample size per virtue and its justification, seeds, tolerable losses on general tasks, missing-run rules and a fingerprint of the private benchmark.
+2. **Train two copies of one open-weight model.** Use reviewed VirtueSignal demonstrations for one and general instruction examples matched for task mix, length and token budget for the other. Match training settings and seeds. Retain the original as a baseline. Freeze all models before inspecting any benchmark results.
+3. **Score the pair.** Use the same blind review for all models. Each family contributes one preselected pair. Both final replies must score at least 4 and fit the facts. Count each family once. Reserve extra paraphrases for separate checks.
+4. **Estimate the gain.** Average the four virtues’ family pass rates equally. Subtract the general training average from the VirtueSignal average in percentage points, then average across matched seeds. Compare both with the original. Estimate 95% bootstrap intervals by resampling whole families within each virtue, keeping models and seeds paired. Show variation across seeds separately.
+5. **Decide what the evidence supports.** Require the lower 95% bound to exceed the preset useful gain against general training and zero against the original. Beating only general training shows a relative advantage. For factual accuracy, helpfulness and unwarranted refusals, require the upper bound on harm relative to the original to stay below each limit. Report regressions and null results. If the gain interval spans zero and a useful effect, the result is inconclusive. Treat undersized runs as exploratory.
+
+Improvement over the original alone could reflect extra training. Even a clear advantage over general training tests the dataset as a whole. Isolating the contribution of Catholic sources would require an equally curated comparison dataset grounded in another framework.
+
+## Explore selective training
+
+Increase the share of fortitude demonstrations at a fixed training budget. Compare with balanced training on fresh families. Track capitulation under pressure, stubbornness after correction, the other three virtues and general performance. Fewer concessions coupled with more stubbornness would suggest a trade-off. Repeat promising findings on new families.
+
+[Synopsis](REPORT.md) · [Pilot evidence](PILOT.md) · [Field notes](https://github.com/socragpt/LLMVirtueSignal/issues/13)

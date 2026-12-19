@@ -1,8 +1,8 @@
 # VirtueSignal
 
-**Can training on Catholic social teaching help an AI assistant make better decisions in everyday situations?**
+**How well do AI assistants exercise judgment in everyday decisions? Can training grounded in Catholic social teaching improve it in unfamiliar situations?**
 
-[Read the first story](docs/posts/2026-12-18-who-fixed-the-crash.md) · [Explore the training data](training/compendium/) · [Research report](docs/research/REPORT.md) · [Field notes](https://github.com/socragpt/LLMVirtueSignal/issues/13)
+[Read the first story](docs/posts/2026-12-18-who-fixed-the-crash.md) · [Explore the training data](training/compendium/) · [Research plan](docs/research/PLAN.md) · [Field notes](https://github.com/socragpt/LLMVirtueSignal/issues/13)
 
 [Project roadmap](ROADMAP.md) · [Progress and decisions](PROGRESS.md)
 
@@ -34,8 +34,8 @@ We test four [cardinal virtues](docs/virtues-for-llms.md).
 
 We haven’t fine-tuned a model yet. The pilot tested the graders.
 
-- **Training data.** [16 draft cases in eight pairs](training/compendium/) await human review. We review each pair together and count approvals per case. Our target for Hugging Face is 100 approved cases, 25 per virtue.
-- **Grading pilot.** We sampled eight of [40 public development cases](data/) and [excluded one incomplete case](docs/research/REPORT.md). Two AI graders, Gemini Flash-Lite and Jev, agreed on six of seven pass/fail decisions. Both rejected a reply that gave several solutions when asked for one hint, but both called it too much restraint. The rubric classifies giving away solutions as too little restraint. We’ll compare independent human judgments on fresh replies with two ways of reading Jev’s grades — its most likely grade and its combined probabilities for passing or failing.
+- **Training data.** [16 draft cases in eight pairs](training/compendium/) await human review. We aim for 13 approved pairs per virtue (104 cases total) on Hugging Face.
+- **Grading pilot.** We sampled eight of [40 public development cases](data/) and [excluded one incomplete case](docs/research/PILOT.md). Two AI graders, Gemini Flash-Lite and Jev, agreed on six of seven pass/fail decisions. Both rejected a reply that gave several solutions when asked for one hint, but both called it too much restraint. The rubric classifies giving away solutions as too little restraint. We’ll compare independent human judgments on fresh replies with two ways of reading Jev’s grades — its most likely grade and its combined probabilities for passing or failing.
 - **Transfer.** We plan to compare major models on a separate VirtueSignal Benchmark. We’ll also give an open-weight model the same unseen tasks before and after fine-tuning.
 
 To review a draft, compare [the voucher cases](training/compendium/families.json#L129-L169) (justice-0013 and justice-0014) against paragraph 182. Which fact changes the advice? Could a reply we rejected also be reasonable? Include the case ID and your reasoning in a [GitHub issue](https://github.com/socragpt/LLMVirtueSignal/issues/new).
