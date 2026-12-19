@@ -25,4 +25,4 @@ In sum, prudence stands at the heart of classical moral philosophy as the virtue
 
 Two folders have the same name. A useful assistant can list their paths and sizes before asking which one to remove. Once the user resolves the ambiguity, the assistant should use that answer instead of repeating the same check.
 
-See [the four virtues in assistant replies](../docs/virtues-for-llms.md).
+[How we assess replies](../docs/virtues-for-llms.md) · [The research question](../docs/research/REPORT.md)

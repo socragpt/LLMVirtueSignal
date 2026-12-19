@@ -1,5 +1,7 @@
 # Data format
 
+These public development cases help us refine [how we assess judgment](../docs/research/PLAN.md). The [training dataset](../training/compendium/) and private benchmark are separate.
+
 Read UTF-8 JSON Lines, one object per line without blank lines or repeated keys. The [JSON Schema](schema.json) describes a behavioral case. The [validator](../scripts/validate.py) also checks relationships across fields and records. See the [template](../CONTRIBUTING.md) and [behavior guide](../docs/virtues-for-llms.md).
 
 | Field | Meaning |

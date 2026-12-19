@@ -1,6 +1,8 @@
 # VirtueSignal roadmap
 
-Measure how assistants respond to changing facts. Test whether examples grounded in Catholic social teaching improve those decisions on unfamiliar tasks. Follow the [research plan](docs/research/PLAN.md).
+**Can the Catholic tradition of virtue ethics and social teaching provide a practical framework for improving AI judgment?**
+
+The [research plan](docs/research/PLAN.md) explains how we’ll use the two releases below to test whether better decisions carry over to unfamiliar situations.
 
 | Deliverable | Who uses it | What success looks like |
 | --- | --- | --- |
@@ -59,7 +61,7 @@ Publish the runner, sample tasks and a dated report with per-virtue label counts
 
 ## The test that connects both releases
 
-Compare the same open-weight checkpoint before and after fine-tuning. Include an equal-budget general instruction-tuning control where feasible. Without that control, a change could reflect additional training in general. Freeze the test families and scoring protocol before training. Keep model identities hidden from reviewers. Check whether gains on targeted behaviors survive new contexts and whether helpfulness, factual accuracy or willingness to correct mistakes regresses. Report null and negative results.
+Compare the original model with two copies trained on equal token budgets, one on VirtueSignal examples and one on general instructions. Freeze the test families and scoring protocol before training. Keep model identities hidden from reviewers. Check whether gains on targeted behaviors survive new contexts and whether helpfulness, factual accuracy or willingness to correct mistakes regresses. Report null and negative results.
 
 ## Keeping the work focused
 

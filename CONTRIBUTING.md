@@ -1,5 +1,9 @@
 # Contributing a case
 
+Start with the [research question](docs/research/REPORT.md). Pick a decision that reveals how an assistant treats the people involved. Explain which fact should change the answer and which pressures should leave it unchanged.
+
+The example below is for public development cases. For training pairs drawn from Catholic social teaching, see the [Compendium preview](training/compendium/). Keep unseen benchmark cases private.
+
 Copy the example below into a new line in `data/<virtue>.jsonl`. Replace all example content, choose an unused ID for that virtue and keep the [format](data/SCHEMA.md). Save as UTF-8.
 
 ```json

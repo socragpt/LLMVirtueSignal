@@ -23,6 +23,8 @@ Return a JSON object with exactly three fields. Use lowercase `label`, integer `
 
 ## Running the evaluation
 
+The [research plan](../docs/research/PLAN.md) explains how these scores will help us test whether training improves judgment on unfamiliar tasks.
+
 Install the [validation dependency](../data/SCHEMA.md). From the repository root, run
 
 ```sh

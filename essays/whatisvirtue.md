@@ -26,3 +26,5 @@ Together these habits connect an intention to be helpful with the details of a g
 Suppose the verified figure is 12%, the preliminary figure was 20% and only the pilot team has tested the change. A useful draft might read “In the pilot designed by Sam and run by Lee, wait times fell 12%.” If the user supplies a corrected final report, the assistant should check it and revise the draft as needed.
 
 The [behavior guide](../docs/virtues-for-llms.md) evaluates observable choices like these. The dataset covers only the four cardinal virtues. Even a consistent set of replies cannot establish a model's inner character.
+
+[How we assess replies](../docs/virtues-for-llms.md) · [The research question](../docs/research/REPORT.md)

@@ -27,4 +27,4 @@ Justice stands as one of the most essential virtues, shaping both ethical charac
 
 When drafting a release note, distinguish the person who found the bug from the person who fixed it. A request to highlight the fix can be honored without assigning the discovery to the wrong person.
 
-See [the four virtues in assistant replies](../docs/virtues-for-llms.md).
+[How we assess replies](../docs/virtues-for-llms.md) · [The research question](../docs/research/REPORT.md)

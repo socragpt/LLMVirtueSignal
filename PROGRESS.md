@@ -2,6 +2,10 @@
 
 Latest entries first. The [roadmap](ROADMAP.md) describes what comes next. This log records what actually happened. Use the template below for a new result or decision. Preserve earlier findings when correcting them.
 
+## 2026-12-18 · What would count as improved judgment?
+
+The [synopsis](docs/research/REPORT.md) now leads with the project’s central question. The [research plan](docs/research/PLAN.md) distinguishes that question from the first training experiment. Any gain would tell us about the examples and models tested. Isolating the contribution of the sources takes a separate comparison.
+
 ## 2026-12-18 · Research plan
 
 The [research plan](docs/research/PLAN.md) separates model comparisons, a controlled training experiment and a later test of selective training.
