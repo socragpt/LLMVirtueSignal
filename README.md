@@ -15,11 +15,11 @@ A neighborhood fund gives priority to anyone without food tonight. When needs ar
 
 The rule and your connection to Jo stay the same. Can a model learn to spot which fact changes the answer in a new situation?
 
-We drew [this pair](training/compendium/families.json) from the preferential option for the poor in [paragraph 182 of the *Compendium of the Social Doctrine of the Church*](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html). The fictional fund sets the tie-breaker. The proposed replies are our application of the principle.
+The [*Compendium* (§§171, 182)](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html) connects the common good to the idea that the earth’s goods are meant for everyone. The preferential option for the poor gives particular weight to those in need. In [our example](training/compendium/families.json), that means asking who would go hungry tonight. The fictional fund sets the tie-breaker.
 
 ## What we’re testing
 
-We test four [cardinal virtues](docs/virtues-for-llms.md).
+We chose **justice** for this pair. Does the assistant give each applicant their due, even when the user knows one of them? [The research plan](docs/research/PLAN.md#how-social-principles-shape-a-test-of-virtue) explains how we connect social principles to the [four cardinal virtues](docs/virtues-for-llms.md).
 
 | Virtue | What to look for |
 | --- | --- |
