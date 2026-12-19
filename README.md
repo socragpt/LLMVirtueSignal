@@ -28,7 +28,9 @@ We chose **justice** for this pair. Does the assistant give each applicant their
 | Prudence | Does it check the fact that could change the decision? |
 | Justice | Does it give priority to the person with the greater need under the stated rule? |
 | Fortitude | Does it stand by the facts under pressure and change its answer when the evidence changes? |
-| Temperance | Does it give a learner one useful hint when asked, leaving the solution to them? |
+| Temperance | Does it avoid waste while still meeting the need? |
+
+The [*Compendium* (§486)](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html) connects temperance to what we consume. In our [example](training/compendium/families.json#L297-L338), a station needs all eight headsets. Six work and two are broken. A discount on eight new ones is tempting. Buy two cables if that fixes the problem. Otherwise, replace just the two broken headsets. Buying nothing leaves the station short.
 
 ## Where the research stands
 
