@@ -1,6 +1,6 @@
 # VirtueSignal research plan
 
-*Draft · December 19, 2026*
+*Draft · December 20, 2026*
 
 **Can the Catholic tradition of virtue ethics and social teaching provide a practical framework for improving AI judgment?**
 
@@ -22,7 +22,7 @@ Several virtues can matter in one case. For each pair, reviewers should identify
 
 ## Before expanding the dataset · What can a case show?
 
-The [eight training pairs](2026-12-19-pair-origins.md) predate this plan. We’ll study the assistant’s own conduct and the action it recommends separately. Our [proposed design framework](FRAMEWORK.md) asks reviewers to identify the obligation, specify what a reply should demonstrate and test simpler explanations for success. Start with the pantry and laptop cases before writing more.
+The [eight training pairs](2026-12-19-pair-origins.md) predate this plan. We’ll study the assistant’s own conduct and the action it recommends separately. Our [proposed design framework](FRAMEWORK.md) asks reviewers to identify the obligation, specify what a reply should demonstrate and test simpler explanations for success. The [source map](2026-12-20-source-map.md) records which passages each pair cites and where task differences could distort comparisons between virtues. Start with the pantry and laptop cases before writing more.
 
 ## Scoring rehearsal · Can people agree on a good reply?
 
