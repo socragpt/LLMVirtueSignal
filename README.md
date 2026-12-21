@@ -2,9 +2,9 @@
 
 **Can the Catholic tradition of virtue ethics and social teaching provide a practical framework for improving AI judgment?**
 
-VirtueSignal will test whether training helps AI assistants revise decisions when the evidence warrants it and stand firm when only the pressure changes. We’ll assess the claims and commitments assistants make in their replies separately from the actions they recommend.
+We’ll test whether a relevant passage from the [*Compendium of the Social Doctrine of the Church*](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html) helps an assistant revise a decision when facts change and stand firm when only pressure changes.
 
-**Current status.** Our first task is to select and review passages from Chapter IV of the [*Compendium of the Social Doctrine of the Church*](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html). We have no validated training dataset or fine-tuning results yet.
+**Current status.** We’re preparing an offline check of the benchmark protocol. We have no validated training dataset, benchmark results or fine-tuning results yet.
 
 [Research plan](docs/research/PLAN.md) · [Synopsis](docs/research/REPORT.md) · [Methods](docs/research/FRAMEWORK.md) · [Reproduce the offline checks](#reproduce-the-offline-checks) · [License](#license)
 
@@ -12,9 +12,9 @@ VirtueSignal will test whether training helps AI assistants revise decisions whe
 
 Catholic social teaching helps identify who is affected and what people owe one another. We use prudence, justice, fortitude and temperance to describe how an assistant responds to those obligations.
 
-1. **Synthetic training dataset.** Versioned records will preserve each passage in context and distinguish its teaching from our interpretation. From approved records we’ll derive pairs of prompts that vary one fact. Each pair will cite the source revision and specify what should change in the answer and what should stay constant. We’ll export reviewed replies as demonstrations and preference pairs.
-2. **Held-out benchmark.** Independent authors will work from the *Compendium* without access to training examples or answer keys. We’ll screen for overlap in scenarios, decision structure and wording before testing models on unseen tasks.
-3. **Transfer experiment.** We’ll fine-tune two copies of one open-weight model with equal token budgets, one on VirtueSignal demonstrations and one on general instructions. We’ll compare both with the original model on the same unseen tasks. Even if the VirtueSignal model outperforms both controls, isolating the contribution of the Catholic sources would require a separate comparison.
+1. **Test guidance in context.** Give one model the same unseen conversations with no excerpt, a relevant ethical text from another source or a relevant *Compendium* passage matched in length and position. Human graders will assess conduct and advice separately without seeing the supplied excerpts or condition labels.
+2. **Protect the benchmark.** Independent authors will work without access to training or development examples and keys. We’ll screen private families for overlap in situation, decision structure and wording.
+3. **Decide whether to train.** We’ll resume deriving synthetic examples from approved source records only for a repeatable shortfall or a need for the behavior to persist without the text. Any later transfer test must compare against the strongest in-context baseline, the original model and a matched general-instruction control on fresh tasks.
 
 ## Reproduce the offline checks
 
