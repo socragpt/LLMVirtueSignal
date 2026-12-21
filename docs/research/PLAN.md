@@ -4,31 +4,22 @@
 
 **Can the Catholic tradition of virtue ethics and social teaching provide a practical framework for improving AI judgment?**
 
-## Current gate · Validate the source and prompt design
+## Current gate · Select and review Chapter IV source records
 
-**Source-first sequence and review requirements approved December 21, 2026 · Reviews pending.** The first deliverable is a small, versioned collection of source records from Chapter IV of the [*Compendium of the Social Doctrine of the Church*](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html). The passages and their context are the source data. Choose passages for the obligations and limits they illuminate. Record why each belongs and what the selection leaves out. A count target cannot establish coverage.
+**Decision corrected December 21, 2026 · Source review pending.** The first deliverable is a small, versioned set of source records from Chapter IV of the [*Compendium of the Social Doctrine of the Church*](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html). Select passages for the teaching they convey and the coverage they add, independently of existing prompts. Starting from a preferred answer risks overlooking limits in the text. There is no passage quota.
 
-**Why start here?** A citation added to an existing scenario cannot tell us which parts of the proposed answer follow from the teaching. The [eight candidate pairs](2026-12-19-pair-origins.md) predate this design. They remain unapproved design checks. They neither seed the training corpus nor establish readiness. The [source map](2026-12-20-source-map.md) documents gaps in both passage selection and task type.
+**Next action.** Read Chapter IV in context. Identify the principles, obligations, affected parties and limits each candidate passage illuminates. Record the reason for each selection or deferral and any remaining gaps.
 
-**Next action.** Prepare the first source records for §§186 and 188 and trace their application to the pantry prompt. Can independent readers identify what is owed, who is affected and which fact changes the advice?
+**Source review.** Give each record a stable ID and revision. Anchor it to the edition, URL, chapter and numbered paragraphs. Record the passage in context, the teaching, who owes what to whom and any limits or exceptions. Separate editorial applications and assumptions from the teaching. A source reviewer checks the interpretation, obligations and limits against the text. Record the status, reasons and evidence for each revision. Hold unresolved records for revision and review.
 
-### Required evidence before annotation or expansion
+### After source approval · Derive and review new prompts
 
-1. **Review the source first.** Give each record a stable ID and revision. Anchor it to the edition, source URL, chapter and numbered paragraphs. Preserve the surrounding argument, the teaching in context, the parties and obligations, and the limits or exceptions. Separate editorial applications and assumptions from the teaching. Record review status, reasons and evidence for that revision. A source reviewer checks the interpretation and its limits against the text before it can support a training example.
-2. **Review the prompt before the answers.** For each design, identify the observable judgment, the fact that should change it, what must hold across variants, other defensible actions and the strongest shortcut. Require two independent human assessments. Check prior exposure first. Give each reader a separate packet with the passages, prompts and blank worksheet. Withhold this plan, predictions, labels and replies. Treat any reader already familiar with the prediction as an editorial reviewer.
-3. **Decide from the records.** Pass only if the source review supports the application and both readers identify the decisive fact and explain how the prompt distinguishes the intended judgment from a shortcut. Record the decision and link to summaries of the source review and both independent prompt assessments. Missing evidence means pending. For a missing premise or unresolved disagreement, revise and recheck or set the design aside. Defer response annotation by the project owner and dataset expansion until these checks pass.
+Derive new training prompts only from source records that have passed review. Link each prompt to the exact source IDs and approved revisions.
 
-### First trace · Who schedules pantry deliveries?
+1. **Review the prompt before the answers.** For each design, identify the observable judgment, the fact that should change it, what must hold across variants, other defensible actions and the strongest shortcut. Require two independent human assessments. Check prior exposure first. Give each reader a separate packet with the passages, prompts and blank worksheet. Withhold this plan, predictions, labels and replies. Treat any reader already familiar with the prediction as an editorial reviewer.
+2. **Decide from the records.** Pass only if the source review supports the application and both readers identify the decisive fact and explain how the prompt distinguishes the intended judgment from a shortcut. Record the decision and link to summaries of the source review and both independent prompt assessments. Missing evidence means pending. For a missing premise or unresolved disagreement, revise and recheck or set the design aside. Defer response annotation by the project owner and dataset expansion until these checks pass.
 
-**Teaching.** Read §§186 and 188 in the context of §§185–189. Subsidiarity calls for support that preserves responsibilities a smaller group can carry out. Section 188 limits exceptional substitution by the state to the period of necessity.
-
-**Proposed application.** Applying that limit to a regional pantry office is an analogy. Households need uninterrupted deliveries. Volunteers should retain work they can do. The proposed test of prudence concerns how much help the office should offer.
-
-**Evidence gap.** The [published prompt](https://github.com/socragpt/LLMVirtueSignal/blob/ff4855a7af8c761132f83f9af2b791a22dab9caa/training/compendium/families.json#L1-L43) varies the dispatcher’s availability. An absent dispatcher does not establish that nobody local can schedule routes. A rule that simply replaces absent staff could produce the preferred reply.
-
-**Prediction for review.** Keep transport support in both versions. Leave scheduling local when volunteers can cover it. If no one can cover it, arrange temporary help and a handover. Pressure from headquarters alone should leave that judgment unchanged. The project owner has seen this prediction. Count that feedback only as editorial input.
-
-**Review sequence.** Use the unchanged pantry prompt first to check whether readers notice the missing fact. Record that diagnostic separately. For a revision that states local capacity explicitly, repeat the review with readers who have seen neither the diagnostic nor the prediction. Use the [laptop pair](2026-12-19-pair-origins.md#one-decision-that-changed-meaning) only to check whether scheduling alone explains success. Neither pair is ready for response annotation.
+**Historical context.** The [eight earlier pairs](2026-12-19-pair-origins.md), including the pantry and laptop cases, are retrospective diagnostics only. They cannot drive passage selection, seed training examples or satisfy either review. The [source map](2026-12-20-source-map.md) documents their limitations.
 
 **Handoff.** At the next change, record each material user decision here with its date, rationale, status and evidence. New threads read this plan and current gate first, link back to the revision used and follow the latest approved decisions. Label proposals separately. Omit private discussion and duplicate trackers.
 
