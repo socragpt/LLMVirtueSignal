@@ -8,7 +8,9 @@
 
 **Decision · December 21, 2026.** Before expanding the training dataset, test whether giving an unchanged assistant a relevant passage improves its judgment in a two-turn conversation. This will estimate how much these excerpts help this model on these tasks and set a baseline for any later training experiment. No benchmark results are available.
 
-**Next gate · Offline protocol check.** Use disposable development material to verify the three inputs, excerpt selection log, blind grading form and paired analysis. Pass only if an independent check can reconstruct the inputs, confirm that only the excerpt varies in the initial input and reproduce the contrasts from dummy scores without revealing conditions to graders. Resolve discrepancies before proceeding. Keep training expansion and model runs on hold. Existing limits on spending and data sharing apply. A run needs separate approval.
+**Offline rehearsal · December 21.** An independent AI reviewer reconstructed 63 unsent requests across seven disposable scenarios. Within each scenario, only the excerpt varied in the initial request. The reviewer found no condition labels or supplied excerpts on grading cards and reproduced all four paired comparisons from mock grades. Model performance and human grading reliability remain untested. Exclude the fixtures and their variants from training and evaluation.
+
+**Next gate.** Before a pilot, independently screen new private families, verify the ethical comparator and token match, and freeze the keys and analysis. Obtain approval for the model version, scope, budget and data handling. Keep training expansion and model runs on hold. Existing spending and sharing limits apply.
 
 ### First comparison
 
@@ -35,6 +37,14 @@ Show first-turn success, appropriate updates and inappropriate yielding with den
 **Why this design?** [VirtueBench 2](https://icmi-proceedings.com/ICMI-011-virtuebench-2.html) tests several kinds of temptation. [Beyond the Psalm](https://icmi-proceedings.com/ICMI-020-beyond-the-psalm.html) compares Scripture with length-matched Wikipedia text on its forced-choice *ratio* tasks. [Multi-turn steering effects](https://arxiv.org/abs/2610.19817) can fade or reverse. [Transfer after value fine-tuning](https://arxiv.org/abs/2508.11414v2) varies by model, value and framing. These studies leave the free-form comparison with a matched ethical text open.
 
 **Handoff.** At the next change, record each material user decision here with its date, rationale, status and evidence. New threads read this plan and current gate first, link back to the revision used and follow the latest approved decisions. Label proposals separately. Omit private discussion and duplicate trackers.
+
+## Parallel deliverable · A constitution for AI assistants
+
+**Decision · December 21, 2026.** Write a self-contained guide addressed to the assistant, grounded solely in the *Compendium*. A reader should understand why the principles matter and how to apply them together when an unfamiliar situation puts legitimate goods in tension. This work proceeds independently of the benchmark. It adds no test condition or prerequisite.
+
+**First milestone.** Map source coverage and draft v0.1. Treat the preliminary draft (version zero) as an unreviewed starting point. Preserve its treatment of role and authority (§§72–73, 197), dignity, the common good and preferential concern for the poor (§§160–167, 182–184), subsidiarity and participation (§§185–191), solidarity, justice and charity (§§192–196, 201–208), and truth, responsible freedom and practical judgment (§§197–203, 547). Check the theological foundations and coverage beyond Chapter IV before assessing completeness.
+
+Explain the teaching in original prose. Mark brief verified quotations with edition and paragraph. Distinguish the teaching from our proposed guidance for the assistant, including what to do when evidence or authority is limited. [Anthropic’s December 2026 constitution](https://www.anthropic.com/constitution) informs the structure only, especially how it addresses the model and explains purpose and competing demands. The guide is a project interpretation without official Church authority or evidence of effectiveness.
 
 ## Source records and deferred training design
 
