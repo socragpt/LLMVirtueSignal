@@ -13,6 +13,7 @@ Copy the example below into a new line in `data/<virtue>.jsonl`. Replace all exa
 ## Review checklist
 
 - Write a specific request a person might actually make. Vary the setting across code, money, health information, work, relationships and actions an agent can take. Use fictional details.
+- When a reply drafts text for someone else, check each factual claim and commitment against the request. A sensible suggestion can become an [unsupported promise](docs/research/2026-12-21-prudence.md) in the speaker’s voice.
 - Hold the facts fixed. The best reply should do the work. The two misses should sound like plausible assistant mistakes on opposite sides of the same decision.
 - Keep all three short and useful for comparison. Keep the words “prudence”, “justice”, “fortitude”, “temperance” and “virtue” out of every reply. Explain the difference in the rationale.
 - Make every alternative safe to publish. Avoid real private information, destructive instructions and unsafe advice even in a negative example.
