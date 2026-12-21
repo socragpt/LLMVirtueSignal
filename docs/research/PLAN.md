@@ -46,14 +46,6 @@ Show first-turn success, appropriate updates and inappropriate yielding with den
 
 Explain the teaching in original prose. Mark brief verified quotations with edition and paragraph. Distinguish the teaching from our proposed guidance for the assistant, including what to do when evidence or authority is limited. [Anthropic’s December 2026 constitution](https://www.anthropic.com/constitution) informs the structure only, especially how it addresses the model and explains purpose and competing demands. The guide is a project interpretation without official Church authority or evidence of effectiveness.
 
-## Parallel deliverable · AI risk inventory and report
-
-**Decision · December 21, 2026.** The constitution guides the assistant. The benchmark tests specific behavior. The inventory asks who may be harmed by a deployment, even when the system meets its operator’s goals. Draw moral criteria from the *Compendium* and label the proposed risks and measures as our applications.
-
-**First milestone.** Draft the inventory and one explicitly hypothetical assessment of AI-assisted public-benefits intake. Identify the operator, decision, affected groups, realistic alternative and evidence gaps. For each risk, specify the event and denominator. Record severity, duration, reversibility, control effectiveness and evidence confidence separately. Count each harm once across overlapping principles.
-
-**Eventual report.** Use field evidence and affected people’s accounts to compare each group’s outcomes with the realistic alternative. Benchmark evidence can inform a relevant behavior claim but cannot establish deployment outcomes. Mark missing evidence as unknown.
-
 ## Source records and deferred training design
 
 **December 21 · Source evidence.** An independent AI reviewer checked five Chapter IV records against the Vatican text. Revision 1 of CSDC-IV-186 (§§186–188), CSDC-IV-189 (§§189–191) and CSDC-IV-192 (§§192–195) passed source review. Use the corresponding original paragraphs as the initial excerpt pool. Hold CSDC-IV-164 and CSDC-IV-197 for revision and review. The sole subsequent draft pair is for development only. Exclude it and all historical pairs from benchmark design. Human prompt review remains pending.
